@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @louis297
-- 👀 I’m interested in nerdy things
-- 🌱 I’m currently learning Azure DevOps and GraphQL
+- 👀 I’m interested in coding, math and physics
+- 🌱 I’m currently learning Agentic coding and fintech knowledge
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
